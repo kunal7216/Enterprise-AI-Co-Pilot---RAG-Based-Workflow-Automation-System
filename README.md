@@ -1,6 +1,7 @@
 
 # Enterprise AI Co-Pilot · RAG-Based Workflow Automation System
 
+
 Enterprise AI Co-Pilot is a Java Spring Boot backend system for document-based workflow automation. It processes invoice and document uploads, extracts structured information using a local LLM, detects fraud signals, retrieves similar historical workflows using pgvector, and generates explainable approval decisions.
 
 The project demonstrates how AI, RAG, rule-based fraud detection, authentication, and backend workflow orchestration can be combined in a practical enterprise-style application.
